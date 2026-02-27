@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rising Waters - Flood Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-5">
+    <div class="card shadow-lg p-4">
+        <h2 class="text-center mb-4">🌊 Rising Waters: Flood Prediction System</h2>
+
+        <form action="/predict" method="post" class="row g-3">
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="Temp" placeholder="Temperature" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="Humidity" placeholder="Humidity" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="CloudCover" placeholder="Cloud Cover" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="ANNUAL" placeholder="Annual Rainfall" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="JanFeb" placeholder="Jan-Feb Rainfall" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="MarMay" placeholder="Mar-May Rainfall" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="JunSep" placeholder="Jun-Sep Rainfall" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="OctDec" placeholder="Oct-Dec Rainfall" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+                <input type="number" step="any" name="avgjune" placeholder="Average June Rainfall" class="form-control" required>
+            </div>
+
+            <div class="col-12 text-center">
+                <button class="btn btn-primary btn-lg">Predict Flood Risk</button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
